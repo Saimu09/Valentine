@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Special 💝</title>
+<style>
+body {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(#ffe6ea, #fff);
+    color: #333;
+    padding-top: 50px;
+}
+h1 { color: #e6005c; }
+button {
+    padding: 14px 30px;
+    font-size: 18px;
+    margin: 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background-color: #ff4d6d;
+    color: white;
+}
+button:hover {
+    background-color: #e6005c;
+}
+.heart {
+    font-size: 40px;
+}
+</style>
+</head>
+<body>
+
+<h2>Oops!</h2>
+<p>Something went wrong 😅</p>
+
+<h1>Hey 😊</h1>
+
+<p class="heart">❤️</p>
+
+<h2>Will you be my Valentine?</h2>
+
+<button onclick="yes()">Yes ❤️</button>
+<button onclick="no()">No 🙈</button>
+
+<script>
+function yes() {
+    document.body.innerHTML = `
+    <h1>I knew it! ❤️</h1>
+    <p>You just made my day 😊</p>
+    <p>Having you in my life means more than words can say.</p>
+    <br>
+    <button onclick="gift()">A Small Surprise 🎁</button>
+    `;
+}
+
+function no() {
+    alert("Haha 😄 I knew you’d click Yes anyway ❤️");
+}
+
+function gift() {
+    document.body.innerHTML = `
+    <h1>Happy Valentine’s Day 💝</h1>
+    <p>You are special, you are appreciated, and you are loved ❤️</p>
+    <p>No matter where life takes us, this moment is just for you.</p>
+    <p class="heart">💞💞💞</p>
+    <p>➡️ Next</p>
+    `;
+}
+</script>
+
+</body>
+</html>
